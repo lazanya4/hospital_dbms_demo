@@ -2,13 +2,13 @@
 Desktop project demo contains fundamental hospital database management system mechanisms. Although the repository only contains Java source code files, a MySQL connector and a database are required for the system to function fully.
 
 ## Screenshots
-![Main Menu](image/main-menu.png)
-![Department Manager](image/dep-man.png)
-![Patient Manager](image/pat-man.png)
+![Main Menu](images/main-menu.png)
+![Department Manager](images/dep-man.png)
+![Patient Manager](images/pat-man.png)
 
 ## Database ER Diagram (TUR)
-![ER Diagram](image/er-tur)
+![ER Diagram](images/er-tur)
 
 ## Database ER Diagram (ENG)
-![ER Diagram](image/lazanya4-hospital_dbms_demo-diagram.png)
+![ER Diagram](images/lazanya4-hospital_dbms_demo-diagram.png)
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/lazanya4/hospital_dbms_demo?utm_source=readme&utm_medium=badge)
