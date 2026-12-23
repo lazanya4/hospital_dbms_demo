@@ -7,8 +7,8 @@ Desktop project demo contains fundamental hospital database management system me
 ![Patient Manager](image/pat-man.png)
 
 ## Database ER Diagram (TUR)
-![ER Diagram](image/Ekran görüntüsü 2026-04-26 221428.png)
+![ER Diagram](image/er-tur)
 
 ## Database ER Diagram (ENG)
-![ER Diagram](image/lazanya4-hospital_dbms_demo-diagram)
+![ER Diagram](image/lazanya4-hospital_dbms_demo-diagram.png)
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/lazanya4/hospital_dbms_demo?utm_source=readme&utm_medium=badge)
