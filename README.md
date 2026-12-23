@@ -1,4 +1,2 @@
 # hospital_dbms_demo
-Temel hastane veri tabanı yönetim sistemi mekanizmalarını içeren masaüstü proje demosu
-
-Depoda sadece Java kaynak kod dosyaları olmasına karşın, bu sistemin tamamıyla çalışabilmesi adına mysql connector ve bir veri tabanı gerekir.
+Desktop project demo contains fundamental hospital database management system mechanisms. Although the repository only contains Java source code files, a MySQL connector and a database are required for the system to function fully.
